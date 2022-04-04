@@ -4,8 +4,10 @@
 
 ### 마일스톤
 
-가장 먼저 작업을 시작하기 전에 마일스톤부터 생성
+매주 수, 금요일에 upstream 에 PR 을 올리기 위한 마일스톤을 작업하기 전에 생성
 깃 이슈 추가 시에 마일스톤을 태그
+
+(프로젝트 기간 동안 프론트엔드, 백엔드 각각 마일스톤을 4개씩 생성)
 
 ### 깃 이슈 관리
 
@@ -13,7 +15,7 @@
 
 예시)
 ```text
-[FE/BE] 스프링 프로젝트 생성
+Title: [FE/BE] 스프링 프로젝트 생성
 
 구현/수정 사항에 대한 요약
 
@@ -80,3 +82,33 @@ feat: spring initializr 추가
 - refactor (refactoring production code, eg. renaming a variable)
 - test (adding missing tests, refactoring tests; no production code change)
 - chore (fix typo; updating grunt tasks etc; no production code change)
+
+### Pull Request
+
+각 `feature` 브랜치를 `frontend`, `backend` 브랜치에 merge 하기 위해 PR 생성
+`frontend` 와 `backend` 브랜치에 `feature` 단위가 모이면 upstream 의 `team-17` 브랜치로 PR 생성
+
+### upstream PR Template -> `team-17` 브랜치로 merge
+
+리뷰어가 보고 이해할 수 있도록 자세한 설명/질문 및 스크린샷/이미지로 추가
+
+```text
+Title: [team-17][FE/BE] 스프링 프로젝트 생성
+
+PR 구현 사항에 대한 요약
+```
+
+### origin PR Template -> `frontend`, `backend` 브랜치로 merge
+
+다른 팀원이 보고 이해할 수 있도록 구현 결과를 스크린샷/이미지로 추가
+
+```text
+Title: [FE/BE] 스프링 프로젝트 생성
+
+PR 구현 사항에 대한 요약
+
+- 세부 구현 사항 1
+- 세부 구현 사항 2
+- 세부 구현 사항 3
+...
+```
