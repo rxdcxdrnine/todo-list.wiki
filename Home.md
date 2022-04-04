@@ -74,8 +74,7 @@ feat: [#ISSUE_NUMBER] spring initializr 추가
 
 ## PR 규칙
 
-![image](https://user-images.githubusercontent.com/50660684/161471752-b3d1c45c-d4b8-4dc0-bf7f-8eaaa951dc9c.png)
-
+![image](https://user-images.githubusercontent.com/50660684/161515439-f420fd02-25d3-4cd0-9b3e-a5b36e6f281d.png)
 
 ### origin PR
 
