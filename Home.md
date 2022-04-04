@@ -1,4 +1,4 @@
-### 작업 순서
+## 작업 순서
 
 마일스톤 -> 깃 이슈 -> 브랜치 생성 -> Pull Request 추가로 작업을 진행
 
@@ -69,6 +69,9 @@ feat: spring initializr 추가
 - chore (fix typo; updating grunt tasks etc; no production code change)
 
 ## PR 규칙
+
+![image](https://user-images.githubusercontent.com/50660684/161471752-b3d1c45c-d4b8-4dc0-bf7f-8eaaa951dc9c.png)
+
 
 ### origin PR
 
