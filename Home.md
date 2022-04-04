@@ -44,7 +44,7 @@ feature 브랜치 생성 시 `feature/#{ISSUE_NUMBER}-FEATURE_NAME` 와 같이 �
 <http://karma-runner.github.io/5.0/dev/git-commit-msg.html>
 
 ```text
-feat: spring initializr 추가
+feat: [#ISSUE_NUMBER] spring initializr 추가
 
 (body 는 작업 내에 세부 구현 사항이 있는 경우에만 작성)
 - 세부 구현사항 1
@@ -55,6 +55,10 @@ feat: spring initializr 추가
 
 (footer 는 작성하지 않음)
 ```
+
+
+예시 : `feat: [#1] spring initializr 추가 `
+
 
 ### 타입 구분
 
