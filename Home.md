@@ -13,7 +13,11 @@
 
 브랜치를 생성하기 전에 먼저 Git Issue 에 작업사항을 올리기
 
-### Git Issue template
+<details>
+<summary>Git Issue Template</summary>
+<div markdown="1">
+
+<br/>
 
 ```text
 Title: [FE/BE] 스프링 프로젝트 생성
@@ -30,6 +34,9 @@ Title: [FE/BE] 스프링 프로젝트 생성
 + Projects
 + Milestone
 ```
+
+</div>
+</details>
 
 ## 브랜치 규칙
 
@@ -63,6 +70,8 @@ feature 브랜치 생성 시 `feature/#{ISSUE_NUMBER}-FEATURE_NAME` 와 같이 �
 <summary>Commit Template</summary>
 <div markdown="1">
 
+<br/>
+
 ```text
 feat: [#ISSUE_NUMBER] spring initializr 추가
 
@@ -94,6 +103,8 @@ feat: [#ISSUE_NUMBER] spring initializr 추가
 <summary>PR Template</summary>
 <div markdown="1">
 
+<br/>
+
 __origin PR Template__
 
 다른 팀원이 보고 이해할 수 있도록 구현 결과를 스크린샷/이미지로 추가
@@ -120,4 +131,3 @@ PR 구현 사항에 대한 요약
 
 </div>
 </details>
-
