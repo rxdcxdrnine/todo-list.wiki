@@ -24,18 +24,18 @@
     {
       "columns": [
         {
-          "column_id": 1,
-          "column_name": "해야할 일",
+          "columnId": 1,
+          "columnName": "해야할 일",
           "count": 2,
           "cards": [
             {
-                "card_id": 1,
+                "cardId": 1,
                 "title": "Java 공부하기",
                 "content": "매주 1시간 동안 Java 책 읽기",
                 "author": "web"
             },
             {
-                "card_id": 2,
+                "cardId": 2,
                 "title": "JavaScript 공부하기",
                 "content": "매주 1시간 동안 JavaScript 책 읽기",
                 "author": "web"
@@ -63,7 +63,7 @@
 - Request Body  
   ```json
   {
-    "column_name": "하고 있는 일"
+    "columnName": "하고 있는 일"
   }
   ```
 
@@ -113,7 +113,7 @@
 - Request Body
   ```json
   {
-    "column_id": 1,
+    "columnId": 1,
     "title": "HTML/CSS 공부하기",
     "content": "매주 1시간 동안 HTML/CSS 책 읽기",
     "author": "web"
@@ -145,7 +145,7 @@
 - Request Body
   ```json
   {
-    "column_id": 1,
+    "columnId": 1,
     "order": 1
   }
   ```
@@ -229,44 +229,44 @@
     {
       "history": [
         {
-          "history_id": 4,
+          "historyId": 4,
           "username": "sam",
-          "card_name": "블로그에 포스팅할 것",
-          "column_name": "해야할 일",
+          "cardName": "블로그에 포스팅할 것",
+          "columnName": "해야할 일",
           "field": "",
-          "old_value": "",
+          "oldValue": "",
           "action": "INSERT",
-          "created_date": "2022-04-06 15:00:00"
+          "createdDate": "2022-04-06 15:00:00"
         },
         {
-          "history_id": 3,
+          "historyId": 3,
           "username": "sam",
-          "card_name": "Github 공부하기",
-          "column_name": "해야할 일",
+          "cardName": "Github 공부하기",
+          "columnName": "해야할 일",
           "field": "",
-          "old_value": "",
+          "oldValue": "",
           "action": "DELETE",
-          "created_date": "2022-04-06 14:00:00"
+          "createdDate": "2022-04-06 14:00:00"
         },
         {
-          "history_id": 2,
+          "historyId": 2,
           "username": "sam",
-          "card_name": "HTML/CSS 공부하기",
-          "column_name": "하고 있는 일",
+          "cardName": "HTML/CSS 공부하기",
+          "columnName": "하고 있는 일",
           "field": "COLUMN_NAME",
-          "old_value": "해야할 일",
+          "oldValue": "해야할 일",
           "action": "MOVE",
-          "created_date": "2022-04-06 13:00:00"
+          "createdDate": "2022-04-06 13:00:00"
         },
         {
-          "history_id": 1,
+          "historyId": 1,
           "username": "sam",
-          "card_name": "HTML/CSS 공부하기",
-          "column_name": "하고 있는 일",
+          "cardName": "HTML/CSS 공부하기",
+          "columnName": "하고 있는 일",
           "field": "CARD_NAME",
-          "old_value": "JAVA ",
+          "oldValue": "JAVA ",
           "action": "UPDATE",
-          "created_date": "2022-04-06 12:00:00"
+          "createdDate": "2022-04-06 12:00:00"
         }
       ]
     }
