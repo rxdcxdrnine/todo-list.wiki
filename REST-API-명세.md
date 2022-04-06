@@ -24,18 +24,18 @@
     {
       "columns": [
         {
-          "columnId": 1,
+          "id": 1,
           "columnName": "해야할 일",
           "count": 2,
           "cards": [
             {
-                "cardId": 1,
+                "id": 1,
                 "title": "Java 공부하기",
                 "content": "매주 1시간 동안 Java 책 읽기",
                 "author": "web"
             },
             {
-                "cardId": 2,
+                "id": 2,
                 "title": "JavaScript 공부하기",
                 "content": "매주 1시간 동안 JavaScript 책 읽기",
                 "author": "web"
@@ -229,7 +229,7 @@
     {
       "history": [
         {
-          "historyId": 4,
+          "id": 4,
           "userName": "sam",
           "cardName": "블로그에 포스팅할 것",
           "columnName": "해야할 일",
@@ -239,7 +239,7 @@
           "createdDate": "2022-04-06 15:00:00"
         },
         {
-          "historyId": 3,
+          "id": 3,
           "userName": "sam",
           "cardName": "Github 공부하기",
           "columnName": "해야할 일",
@@ -249,7 +249,7 @@
           "createdDate": "2022-04-06 14:00:00"
         },
         {
-          "historyId": 2,
+          "id": 2,
           "userName": "sam",
           "cardName": "HTML/CSS 공부하기",
           "columnName": "하고 있는 일",
@@ -259,7 +259,7 @@
           "createdDate": "2022-04-06 13:00:00"
         },
         {
-          "historyId": 1,
+          "id": 1,
           "userName": "sam",
           "cardName": "HTML/CSS 공부하기",
           "columnName": "하고 있는 일",
