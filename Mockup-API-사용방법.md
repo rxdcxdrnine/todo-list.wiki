@@ -13,7 +13,7 @@ npm i -g json-server
 json-server --watch db.json --routes routes.json --port 3000
 ```
 
-위와 같은 명령으로 mockup 서버 구성 시, `http://localhost:3000/` 에 REST API 요청을 보낼 수 있습니다.  
+위와 같은 명령으로 mockup 서버 실행 시, `http://localhost:3000/` 에 REST API 요청을 보낼 수 있습니다.  
 예) `GET http://localhost:3000/columns`, `POST http://localhost:3000/cards`
 
 ** 주의!  
