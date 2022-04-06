@@ -230,7 +230,7 @@
       "history": [
         {
           "historyId": 4,
-          "username": "sam",
+          "userName": "sam",
           "cardName": "블로그에 포스팅할 것",
           "columnName": "해야할 일",
           "field": "",
@@ -240,7 +240,7 @@
         },
         {
           "historyId": 3,
-          "username": "sam",
+          "userName": "sam",
           "cardName": "Github 공부하기",
           "columnName": "해야할 일",
           "field": "",
@@ -250,7 +250,7 @@
         },
         {
           "historyId": 2,
-          "username": "sam",
+          "userName": "sam",
           "cardName": "HTML/CSS 공부하기",
           "columnName": "하고 있는 일",
           "field": "COLUMN_NAME",
@@ -260,7 +260,7 @@
         },
         {
           "historyId": 1,
-          "username": "sam",
+          "userName": "sam",
           "cardName": "HTML/CSS 공부하기",
           "columnName": "하고 있는 일",
           "field": "CARD_NAME",
