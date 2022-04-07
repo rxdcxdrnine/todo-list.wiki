@@ -137,7 +137,7 @@
 카드가 이동할 컬럼 ID 와 순서를 지정해 카드를 이동합니다. 
 
 - API Endpoint  
-  `POST /cards/:id/move`
+  `PUT /cards/:id/move`
 
 - Path Variable  
   Required: `id=[integer]`
