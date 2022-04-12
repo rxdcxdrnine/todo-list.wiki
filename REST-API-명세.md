@@ -222,51 +222,83 @@
 - API Endpoint  
   `GET /histories`
 
+- Request Parameter  
+  Optional: `page=[integer], size=[integer]`
+
 - Success Response 
   - Status: `200 OK`
   - Contents
     ```json
     {
-      "history": [
+      "hasNext": true,
+      "data": [
         {
-          "id": 4,
-          "userName": "sam",
-          "cardName": "블로그에 포스팅할 것",
-          "columnName": "해야할 일",
-          "field": "",
-          "oldValue": "",
-          "action": "INSERT",
-          "createdDate": "2022-04-06 15:00:00"
-        },
-        {
-          "id": 3,
-          "userName": "sam",
-          "cardName": "Github 공부하기",
-          "columnName": "해야할 일",
-          "field": "",
-          "oldValue": "",
+          "historyId": 6,
+          "userName": "유저 이름",
+          "columnName": "컬럼 이름",
+          "title": "제목",
           "action": "DELETE",
-          "createdDate": "2022-04-06 14:00:00"
+          "createDateTime": "2022-04-13 00:55:59"
         },
         {
-          "id": 2,
-          "userName": "sam",
-          "cardName": "HTML/CSS 공부하기",
-          "columnName": "하고 있는 일",
-          "field": "COLUMN_NAME",
-          "oldValue": "해야할 일",
-          "action": "MOVE",
-          "createdDate": "2022-04-06 13:00:00"
-        },
-        {
-          "id": 1,
-          "userName": "sam",
-          "cardName": "HTML/CSS 공부하기",
-          "columnName": "하고 있는 일",
-          "field": "CARD_NAME",
-          "oldValue": "JAVA ",
+          "historyId": 5,
+          "userName": "유저 이름",
+          "columnName": "컬럼 이름",
+          "title": "제목",
           "action": "UPDATE",
-          "createdDate": "2022-04-06 12:00:00"
+          "createDateTime": "2022-04-13 00:55:59",
+          "fields": [
+            {
+              "modifiedFieldId": 2,
+              "field": "TITLE",
+              "oldValue": "제목",
+              "newValue": "변경된 제목"
+            },
+            {
+              "modifiedFieldId": 3,
+              "field": "CONTENT",
+              "oldValue": "내용",
+              "newValue": "변경된 내용"
+            },
+            {
+              "modifiedFieldId": 4,
+              "field": "AUTHOR",
+              "oldValue": "작성자",
+              "newValue": "변경된 작성자"
+            }
+          ]
+        },
+        {
+          "historyId": 4,
+          "userName": "유저 이름",
+          "columnName": "컬럼 이름",
+          "title": "제목",
+          "action": "MOVE",
+          "createDateTime": "2022-04-13 00:55:59",
+          "fields": [
+            {
+              "modifiedFieldId": 1,
+              "field": "COLUMN",
+              "oldValue": "컬럼 이름",
+              "newValue": "이동한 컬럼 이름"
+            }
+          ]
+        },
+        {
+          "historyId": 3,
+          "userName": "유저 이름",
+          "columnName": "컬럼 이름",
+          "title": "제목",
+          "action": "CREATE",
+          "createDateTime": "2022-04-13 00:55:59"
+        },
+        {
+          "historyId": 2,
+          "userName": "유저 이름",
+          "columnName": "컬럼 이름",
+          "title": "제목",
+          "action": "DELETE",
+          "createDateTime": "2022-04-13 00:55:59"
         }
       ]
     }
