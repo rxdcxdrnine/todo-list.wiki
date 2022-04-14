@@ -21,81 +21,49 @@
   - Status: `200` OK
   - Contents
     ```json
-    {
-      "columns": [
-        {
-          "id": 1,
-          "columnName": "해야할 일",
-          "count": 2,
-          "cards": [
-            {
-                "id": 1,
-                "title": "Java 공부하기",
-                "content": "매주 1시간 동안 Java 책 읽기",
-                "author": "web"
-            },
-            {
-                "id": 2,
-                "title": "JavaScript 공부하기",
-                "content": "매주 1시간 동안 JavaScript 책 읽기",
-                "author": "web"
-            }
+    [
+      {
+        "columnId": 1,
+        "columnName": "해야할 일",
+        "cards": [
+          {
+            "cardId": 1,
+            "title": "TODO LIST 만들기",
+            "content": "매주 1시간 동안 TODO LIST 작성하기",
+            "author": "작성자",
+            "createdDateTime": "2022-04-06 00:00:00"
+          }
         ]
-    }
+      },
+      {
+        "columnId": 2,
+        "columnName": "하고 있는 일",
+        "cards": [
+          {
+            "cardId": 4,
+            "title": "HTML/CSS 공부하기",
+            "content": "매주 1시간 동안 HTML/CSS 책 읽기",
+            "author": "작성자",
+            "createdDateTime": "2022-04-06 00:00:00"
+          },
+          {
+            "cardId": 3,
+            "title": "SQL 공부하기",
+            "content": "매주 1시간 동안 SQL 책 읽기",
+            "author": "작성자",
+            "createdDateTime": "2022-04-06 00:00:00"
+          }
+        ]
+      },
+      {
+        "columnId": 3,
+        "columnName": "완성한 일"
+      }
+    ]
     ```
 
 </div>
 </details>
-
-<br/>
-
-<details>
-<summary>컬럼 추가하기</summary>
-<div markdown="1">
-
-<br/>
-
-컬럼 이름과 함께 컬럼을 추가합니다.
-
-- API Endpoint  
-  `POST /columns`
-
-- Request Body  
-  ```json
-  {
-    "columnName": "하고 있는 일"
-  }
-  ```
-
-- Success Response
-  - Status: `201 CREATED`
-
-</div>
-</details>
-
-<br/>
-
-<details>
-<summary>컬럼 삭제하기</summary>
-<div markdown="1">
-
-<br/>
-
-컬럼 ID 로 컬럼을 삭제합니다.
-
-- API Endpoint  
-  `DELETE /columns/:id`
-
-- Path Variable  
-  Required: `id=[integer]`
-
-- Success Response 
-  - Status: `204 NO CONTENT`
-
-</div>
-</details>
-
-<br/>
 
 ## Cards
 
@@ -116,12 +84,25 @@
     "columnId": 1,
     "title": "HTML/CSS 공부하기",
     "content": "매주 1시간 동안 HTML/CSS 책 읽기",
-    "author": "web"
+    "author": "web",
+    "nextId": null
   }
   ```
 
 - Success Response 
   - Status: `201 CREATED`
+  - Contents:
+    ```
+    {
+      "historyId": 13,
+      "userName": "Miller",
+      "columnName": "완성한 일",
+      "title": "TypeScript 공부하기",
+      "action": "CREATE",
+      "createDateTime": "2022-04-14 02:31:36"
+    }
+    ```
+
 
 </div>
 </details>
