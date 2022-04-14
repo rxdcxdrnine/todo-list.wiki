@@ -92,17 +92,16 @@
 - Success Response 
   - Status: `201 CREATED`
   - Contents:
-    ```
+    ```json
     {
-      "historyId": 13,
-      "userName": "Miller",
-      "columnName": "완성한 일",
+      "historyId": 1,
+      "userName": "관리자",
+      "columnName": "해야할 일",
       "title": "TypeScript 공부하기",
       "action": "CREATE",
-      "createDateTime": "2022-04-14 02:31:36"
+      "createDateTime": "2022-04-06 00:00:00"
     }
     ```
-
 
 </div>
 </details>
@@ -126,13 +125,32 @@
 - Request Body
   ```json
   {
-    "columnId": 1,
-    "order": 1
+    "columnId": 2,
+    "nextId": null
   }
   ```
 
 - Success Response 
   - Status: `201 CREATED`
+  - Content
+    ```json
+      {
+      "historyId": 2,
+      "userName": "관리자",
+      "columnName": "하고있는 일",
+      "title": "TypeScript 공부하기",
+      "action": "MOVE",
+      "createDateTime": "2022-04-06 00:00:00",
+      "fields": [
+        {
+          "modifiedFieldId": 1,
+          "field": "COLUMN",
+          "oldValue": "해야할 일",
+          "newValue": "하고있는 일"
+        }
+      ]
+    }
+    ```
 
 </div>
 </details>
@@ -156,14 +174,39 @@
 - Request Body
   ```json
   {
-    "title": "TypeScript 공부하기",
-    "content": "매주 1시간 동안 TypeScript 책 읽기",
-    "author": "mobile"
+    "author": "관리자",
+    "content": "Rust 공부하기",
+    "title": "매주 1시간 동안 Rust 책 읽기"
   }
   ```
 
 - Success Response 
   - Status: `200 OK`
+  - Content
+    ```json
+    {
+    "historyId": 3,
+    "userName": "관리자",
+    "columnName": "하고있는 일",
+    "title": "매주 1시간 동안 Rust 책 읽기",
+    "action": "UPDATE",
+    "createDateTime": "2022-04-06 00:00:00",
+    "fields": [
+      {
+        "modifiedFieldId": 2,
+        "field": "TITLE",
+        "oldValue": "TypeScript 공부하기",
+        "newValue": "매주 1시간 동안 Rust 책 읽기"
+      },
+      {
+        "modifiedFieldId": 3,
+        "field": "CONTENT",
+        "oldValue": "매주 1시간 동안 TypeScript 책 읽기",
+        "newValue": "Rust 공부하기"
+      }
+    ]
+  }
+  ```
 
 </div>
 </details>
@@ -186,6 +229,17 @@
 
 - Success Response 
   - Status: `204 NO CONTENT`
+  - Content
+    ```json
+    {
+      "historyId": 4,
+      "userName": "관리자",
+      "columnName": "해야할 일",
+      "title": "TypeScript 공부하기",
+      "action": "DELETE",
+      "createDateTime": "2022-04-06 00:00:00"
+    }
+    ```
 
 </div>
 </details>
@@ -211,80 +265,66 @@
   - Contents
     ```json
     {
-      "hasNext": true,
+      "hasNext": false,
       "data": [
         {
-          "historyId": 6,
-          "userName": "유저 이름",
-          "columnName": "컬럼 이름",
-          "title": "제목",
+          "historyId": 4,
+          "userName": "관리자",
+          "columnName": "해야할 일",
+          "title": "TypeScript 공부하기",
           "action": "DELETE",
-          "createDateTime": "2022-04-13 00:55:59"
+          "createDateTime": "2022-04-06 00:00:00"
         },
         {
-          "historyId": 5,
-          "userName": "유저 이름",
-          "columnName": "컬럼 이름",
-          "title": "제목",
+          "historyId": 3,
+          "userName": "관리자",
+          "columnName": "하고있는 일",
+          "title": "매주 1시간 동안 Rust 책 읽기",
           "action": "UPDATE",
-          "createDateTime": "2022-04-13 00:55:59",
+          "createDateTime": "2022-04-06 00:00:00",
           "fields": [
             {
               "modifiedFieldId": 2,
               "field": "TITLE",
-              "oldValue": "제목",
-              "newValue": "변경된 제목"
+              "oldValue": "TypeScript 공부하기",
+              "newValue": "매주 1시간 동안 Rust 책 읽기"
             },
             {
               "modifiedFieldId": 3,
               "field": "CONTENT",
-              "oldValue": "내용",
-              "newValue": "변경된 내용"
-            },
-            {
-              "modifiedFieldId": 4,
-              "field": "AUTHOR",
-              "oldValue": "작성자",
-              "newValue": "변경된 작성자"
+              "oldValue": "매주 1시간 동안 TypeScript 책 읽기",
+              "newValue": "Rust 공부하기"
             }
           ]
         },
         {
-          "historyId": 4,
-          "userName": "유저 이름",
-          "columnName": "컬럼 이름",
-          "title": "제목",
+          "historyId": 2,
+          "userName": "관리자",
+          "columnName": "하고있는 일",
+          "title": "TypeScript 공부하기",
           "action": "MOVE",
-          "createDateTime": "2022-04-13 00:55:59",
+          "createDateTime": "2022-04-06 00:00:00",
           "fields": [
             {
               "modifiedFieldId": 1,
               "field": "COLUMN",
-              "oldValue": "컬럼 이름",
-              "newValue": "이동한 컬럼 이름"
+              "oldValue": "해야할 일",
+              "newValue": "하고있는 일"
             }
           ]
         },
         {
-          "historyId": 3,
-          "userName": "유저 이름",
-          "columnName": "컬럼 이름",
-          "title": "제목",
+          "historyId": 1,
+          "userName": "관리자",
+          "columnName": "해야할 일",
+          "title": "TypeScript 공부하기",
           "action": "CREATE",
-          "createDateTime": "2022-04-13 00:55:59"
-        },
-        {
-          "historyId": 2,
-          "userName": "유저 이름",
-          "columnName": "컬럼 이름",
-          "title": "제목",
-          "action": "DELETE",
-          "createDateTime": "2022-04-13 00:55:59"
+          "createDateTime": "2022-04-06 00:00:00"
         }
       ]
     }
     ```
-    ** `field=["COULMN_NAME"|"CARD_NAME"]`  
+    ** `field=["COLUMN"|"TITLE"|"CONTENT"|"AUTHOR"]`  
     ** `action=["INSERT"|"MOVE"|"UPDATE"|"DELETE"]`
 
 </div>
