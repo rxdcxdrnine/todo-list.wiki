@@ -166,7 +166,7 @@
 카드에서 제목, 내용 혹은 저자를 업데이트합니다.
 
 - API Endpoint  
-  `PUT /cards/:id`
+  `PATCH /cards/:id`
 
 - Path Variable  
   Required: `id=[integer]`
